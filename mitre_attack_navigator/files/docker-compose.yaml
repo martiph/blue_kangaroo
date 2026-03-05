@@ -1,0 +1,13 @@
+services:
+  attack_navigator:
+    build: ./code/attack-navigator 
+    ports: ["4200:4200"]
+    restart: always
+    networks:
+      - attack_navigator
+
+
+networks:
+  attack_navigator:
+    driver: bridge
+    attachable: true

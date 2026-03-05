@@ -1,0 +1,3 @@
+[submodule "mitre_attack_navigator/files/code/attack-navigator"]
+	path = mitre_attack_navigator/files/code/attack-navigator
+	url = git@github.com:mitre-attack/attack-navigator.git
